@@ -8,3 +8,89 @@
 [2025-10-31T13:23:15.824Z] info: custom.js was copied to the config folder
 [2025-10-31T13:36:05.507Z] error: <credentialedProxyHandler> HTTP Error 401 calling https://portainer.dala-cirius.ts.net/api/endpoints/3/docker/containers/json?all=1
 [2025-10-31T13:36:05.944Z] error: <credentialedProxyHandler> HTTP Error 401 calling https://portainer.dala-cirius.ts.net/api/endpoints/3/docker/containers/json?all=1
+[2025-10-31T15:10:38.188Z] error: bad indentation of a mapping entry (27:5)
+
+ 24 |         siteMonitor: https://tsdpro ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |     href: https://registry.dala-cir ...
+----------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://regist ...
+[2025-10-31T15:10:38.191Z] error: bad indentation of a mapping entry (27:5)
+
+ 24 |         siteMonitor: https://tsdpro ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |     href: https://registry.dala-cir ...
+----------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://regist ...
+[2025-10-31T15:10:38.201Z] error: bad indentation of a mapping entry (27:5)
+
+ 24 |         siteMonitor: https://tsdpro ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |     href: https://registry.dala-cir ...
+----------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://regist ...
+[2025-10-31T15:10:38.226Z] error: bad indentation of a mapping entry (27:5)
+
+ 24 |         siteMonitor: https://tsdpro ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |     href: https://registry.dala-cir ...
+----------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://regist ...
+[2025-10-31T15:10:38.274Z] error: Failed to load services.yaml, please check for errors
+[2025-10-31T15:10:38.275Z] error: YAMLException: bad indentation of a mapping entry (27:5)
+
+ 24 |         siteMonitor: https://tsdpro ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |     href: https://registry.dala-cir ...
+----------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://regist ...
+[2025-10-31T15:10:38.337Z] error: Failed to load services.yaml, please check for errors
+[2025-10-31T15:10:38.338Z] error: YAMLException: bad indentation of a mapping entry (27:5)
+
+ 24 |         siteMonitor: https://tsdpro ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |     href: https://registry.dala-cir ...
+----------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://regist ...
+[2025-10-31T15:10:38.942Z] error: Failed to load services.yaml, please check for errors
+[2025-10-31T15:10:38.942Z] error: YAMLException: bad indentation of a mapping entry (27:5)
+
+ 24 |         siteMonitor: https://tsdpro ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |     href: https://registry.dala-cir ...
+----------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://regist ...
+[2025-10-31T15:11:03.883Z] error: Failed to load services.yaml, please check for errors
+[2025-10-31T15:11:03.884Z] error: YAMLException: bad indentation of a sequence entry (27:13)
+
+ 24 |         siteMonitor: https://tsdproxy.dala- ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |         href: https://registry.dala-cirius. ...
+------------------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://registry.dala- ...
+[2025-10-31T15:11:04.274Z] error: Failed to load services.yaml, please check for errors
+[2025-10-31T15:11:04.275Z] error: YAMLException: bad indentation of a sequence entry (27:13)
+
+ 24 |         siteMonitor: https://tsdproxy.dala- ...
+ 25 |         container: ports
+ 26 |     - Private Docker Images
+ 27 |         href: https://registry.dala-cirius. ...
+------------------^
+ 28 |         icon: docker
+ 29 |         siteMonitor: https://registry.dala- ...

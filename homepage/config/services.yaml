@@ -23,3 +23,8 @@
         icon: port-note
         siteMonitor: https://tsdproxy.dala-cirius.ts.net
         container: ports
+    - Private Docker Images:
+        href: https://registry.dala-cirius.ts.net/v2/_catalog
+        icon: docker
+        siteMonitor: https://registry.dala-cirius.ts.net/v2/_catalog
+        container: registry
