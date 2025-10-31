@@ -1,0 +1,10 @@
+[2025-10-31T13:21:54.581Z] info: kubernetes.yaml was copied to the config folder
+[2025-10-31T13:23:15.755Z] info: docker.yaml was copied to the config folder
+[2025-10-31T13:23:15.757Z] info: services.yaml was copied to the config folder
+[2025-10-31T13:23:15.758Z] info: bookmarks.yaml was copied to the config folder
+[2025-10-31T13:23:15.759Z] info: proxmox.yaml was copied to the config folder
+[2025-10-31T13:23:15.822Z] info: widgets.yaml was copied to the config folder
+[2025-10-31T13:23:15.823Z] info: custom.css was copied to the config folder
+[2025-10-31T13:23:15.824Z] info: custom.js was copied to the config folder
+[2025-10-31T13:36:05.507Z] error: <credentialedProxyHandler> HTTP Error 401 calling https://portainer.dala-cirius.ts.net/api/endpoints/3/docker/containers/json?all=1
+[2025-10-31T13:36:05.944Z] error: <credentialedProxyHandler> HTTP Error 401 calling https://portainer.dala-cirius.ts.net/api/endpoints/3/docker/containers/json?all=1

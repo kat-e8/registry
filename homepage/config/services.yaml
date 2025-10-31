@@ -1,0 +1,25 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/services/
+
+- Infrastructure:
+    - Portainer:
+        href: https://portainer.dala-cirius.ts.net
+        icon: portainer
+        siteMonitor: https://portainer.dala-cirius.ts.net
+        container: portainer
+    - File Browser:
+        href: https://filebrowser.dala-cirius.ts.net
+        icon: filebrowser
+        siteMonitor: https://filebrowser.dala-cirius.ts.net
+        container: filebrowser
+    - TSDProxy:
+        href: https://tsdproxy.dala-cirius.ts.net
+        icon: tailscale-light
+        siteMonitor: https://tsdproxy.dala-cirius.ts.net
+        container: tsdproxy
+    - Open Port Finder:
+        href: https://ports.dala-cirius.ts.net
+        icon: port-note
+        siteMonitor: https://tsdproxy.dala-cirius.ts.net
+        container: ports
