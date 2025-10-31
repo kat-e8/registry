@@ -1,0 +1,18 @@
+services:
+  registry:
+    image: registry:2
+    container_name: registry
+    ports:
+      - "5000:5000"
+    volumes:
+      - data:/var/lib/registry
+    environment:
+      FB_DATABASE: /data/database.db
+    labels:
+      tsdproxy.enable: true
+      tsdproxy.ephemeral: false
+    restart: unless-stopped
+
+volumes:
+  data:
+  
